@@ -6,6 +6,6 @@
 [Results](https://github.com/kenzierichards/OSproject2/wiki/Results)  
 
 ### Team Members:
-Isaiah Jones
-Daniel Kantor
+Isaiah Jones  
+Daniel Kantor  
 MacKenzie Richards
