@@ -1,5 +1,5 @@
 ## First-Fit Memory Management Overview
-First-fit memory management allocates the first hole of memory that is large enough to accomodate the process. In our implementation, the search for the first-fit hole will start from the beginning of memory.
+First-fit memory management allocates the first hole of memory that is large enough to accomodate the process. In our implementation, the search for the first-fit hole will start from the beginning of memory. From there, it will check any available holes against the size of the incoming process. If the hole is larger than the memory requirement, it will place the process there. If not, the search continues until an adequate hole is found.
 
 ### Pros
 A benefit to first-fit memory management is that it is the fastest search strategy. The search immediately stops at the first hole that can accomodate the new process.
