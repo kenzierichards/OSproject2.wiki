@@ -1,3 +1,8 @@
+## Team Members:
+Daniel Kantor  
+
+MacKenzie Richards
+
 ## Project Summary
 For this project, we will be implementing the first-fit memory management strategy to see how the algorithm functions across various scenarios constraining system memory. Our program will simulate 40 randomly generated processes using a seed value with different service and memory requirements that collectively total to 10 MB, and load them into memory every 100 cycles for each scenario. These processes will be loaded onto one of 4 simulated processors running at 3GHz
 
@@ -18,7 +23,3 @@ Each scenario should also be completed in a reasonable amount of time, running n
 [Simulator Explanation](https://github.com/kenzierichards/OSproject2/wiki/Simulator-Explanation)  
 [Results](https://github.com/kenzierichards/OSproject2/wiki/Results)  
 
-## Team Members:
-Isaiah Jones  
-Daniel Kantor  
-MacKenzie Richards
