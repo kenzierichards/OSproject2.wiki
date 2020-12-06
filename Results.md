@@ -1,3 +1,17 @@
+## Scenario 1
+* Execution Time: 253,644 nanoseconds
+
+## Scenario 2
+* Execution Time: 158,304 nanoseconds
+
+## Scenario 3
+* Execution Time: 389,027 nanoseconds
+
+## Scenario 4
+* Execution Time: 10,329,545 nanoseconds
+
+
+
 ## Time to Complete
 * Scenario 1: 253644 nanoseconds
 * Scenario 2: 158304 nanoseconds
