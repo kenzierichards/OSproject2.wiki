@@ -10,14 +10,6 @@
 ## Scenario 4
 * Execution Time: 10,329,545 nanoseconds
 
-
-
-## Time to Complete
-* Scenario 1: 253644 nanoseconds
-* Scenario 2: 158304 nanoseconds
-* Scenario 3: 389027 nanoseconds
-* Scenario 4: 10329545 nanoseconds
-
 ## Process Completion Under Memory Constraints
 In scenarios in which memory was constrained, an incoming process replaced a process only after its completion. This led to significantly longer times to complete these processes -- scenario 3 more than doubled the time the first-fit algorithm took to run without memory constraints, and the final scenario almost tripled the time of scenario 3 to fit in each randomly generated process.
 
